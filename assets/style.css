@@ -407,6 +407,18 @@ main h2 + p {
   font-weight: 300;
 }
 
+#page_five h2:last-of-type {
+  margin-bottom: 20px;
+}
+
+#page_five h2:last-of-type ~ p {
+  margin-left: 24px;
+  padding: 12px 18px;
+  border-left: 4px solid var(--code-blue);
+  background: #eef4ff;
+  font-size: 0.96rem;
+}
+
 main a {
   color: var(--code-blue);
   text-decoration-thickness: 1px;
