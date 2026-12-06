@@ -14,6 +14,7 @@ The city of Munich spent a decade moving to its own Linux system, LiMux, but lat
 ## Different viewpoints
 For a volunteer maintainer, the cost is pressure and unpaid work. For a municipality, it is migration effort and the risk that support disappears. For a researcher or a student, a tool might be abandoned halfway through a thesis. This is why you need to check the activity of an open source project before relying on it.
 
+## References
 CACM (2014). [Heartbleed bug provokes open source soul-searching](https://cacm.acm.org/?p=224984)
 
 Wikipedia. [Core Infrastructure Initiative](https://en.wikipedia.org/wiki/Core_Infrastructure_Initiative)

@@ -14,7 +14,7 @@ In 2025 The Ministry of Digital Affairs started testing LibreOffice in order to 
 ## It helps students
 I can install LibreOffice on any computer without a licence.
 
-## Sources
+## References
 Open Source Initiative. [The Open Source AI Definition 1.0](https://opensource.org/deepdive)
 
 Opensource.com (2023). [A brief history of LibreOffice](https://opensource.com/article/23/2/libreoffice-history)
