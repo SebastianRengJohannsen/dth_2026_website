@@ -234,3 +234,368 @@ main img {
   align-self: center;
   margin: 0;
 }
+
+/* Tech editorial refresh */
+:root {
+  --ink: #15181d;
+  --muted: #667085;
+  --paper: #f7f9fc;
+  --line: #dde3ea;
+  --code-blue: #2563eb;
+  --accent-red: #d9485f;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--ink);
+  background:
+    linear-gradient(rgba(37, 99, 235, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(37, 99, 235, 0.035) 1px, transparent 1px),
+    var(--paper);
+  background-size: 32px 32px;
+  line-height: 1.7;
+}
+
+header {
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid var(--line);
+}
+
+#navBar {
+  min-height: 64px;
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+}
+
+#navBar > a {
+  color: var(--ink);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+#navBar > a::before {
+  content: "// ";
+  color: var(--code-blue);
+}
+
+#navBar nav ul {
+  gap: 6px;
+  align-items: center;
+}
+
+.navLink {
+  display: block;
+  margin: 0;
+  padding: 8px 10px;
+  border-radius: 6px;
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+.navLink:hover,
+.navLink:focus-visible {
+  color: var(--code-blue);
+  background: #edf3ff;
+}
+
+#totalCount {
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+#pageHero {
+  height: clamp(220px, 34vh, 380px);
+  position: relative;
+  overflow: hidden;
+}
+
+#pageHero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(12, 18, 30, 0.82), rgba(12, 18, 30, 0.28)),
+    linear-gradient(0deg, rgba(37, 99, 235, 0.2), transparent 55%);
+}
+
+#bannerShadow {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  background: transparent;
+  align-items: center;
+}
+
+h1 {
+  max-width: 980px;
+  margin: 0 auto;
+  color: var(--white);
+  font-family: var(--projectFont);
+  font-size: clamp(2.25rem, 5vw, 4.5rem);
+  line-height: 1.05;
+  letter-spacing: 0;
+  text-wrap: balance;
+}
+
+.defaultPageMargin {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 980px;
+  width: calc(100% - 48px);
+}
+
+main.defaultPageMargin {
+  width: min(980px, calc(100% - 48px));
+  padding: 70px 0 30px;
+}
+
+#content {
+  margin-bottom: 80px;
+  font-size: 1.04rem;
+}
+
+#content > h1,
+#content > h2 {
+  scroll-margin-top: 24px;
+}
+
+#content > h2 {
+  position: relative;
+  margin: 52px 0 16px;
+  padding-top: 26px;
+  border-top: 1px solid var(--line);
+  color: var(--ink);
+  font-size: clamp(1.55rem, 3vw, 2.15rem);
+  line-height: 1.2;
+}
+
+#content > h2::before {
+  content: "";
+  display: inline-block;
+  width: 28px;
+  height: 4px;
+  margin-right: 12px;
+  vertical-align: middle;
+  background: var(--code-blue);
+}
+
+#content > h3 {
+  margin: 34px 0 10px;
+  color: var(--ink);
+  font-size: 1.22rem;
+}
+
+#content p {
+  max-width: 72ch;
+}
+
+main h2 + p {
+  position: relative;
+  margin-top: 18px;
+  padding: 14px 18px;
+  border-left: 3px solid var(--code-blue);
+  background: #eef4ff;
+  color: #354052;
+  font-size: 1.08rem;
+  font-weight: 300;
+}
+
+main a {
+  color: var(--code-blue);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+main a:hover {
+  color: var(--accent-red);
+}
+
+#content table {
+  width: 100%;
+  margin: 24px 0;
+  border-collapse: collapse;
+  background: var(--white);
+  border: 1px solid var(--line);
+  font-size: 0.92rem;
+}
+
+#content th,
+#content td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+#content th {
+  background: #edf3ff;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+#content tr:last-child td {
+  border-bottom: 0;
+}
+
+#content img {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 18px 50px rgba(34, 48, 74, 0.12);
+}
+
+#page_two h2 {
+  color: var(--ink);
+}
+
+#charCount {
+  margin: -55px 0 45px;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+#carouselMain {
+  gap: 12px;
+  min-height: 390px;
+  align-items: stretch;
+}
+
+.carouselArt {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--white);
+  box-shadow: 0 10px 30px rgba(34, 48, 74, 0.08);
+}
+
+.carouselArt h3 {
+  margin: 0 0 12px;
+  line-height: 1.25;
+}
+
+.carouselArt img {
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.carouselBtn {
+  width: 44px;
+  height: 44px;
+  margin: 0 6px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--ink);
+  font-size: 20px;
+}
+
+.carouselBtn:hover {
+  border-color: var(--code-blue);
+  color: var(--code-blue);
+  transform: translateY(-2px);
+}
+
+footer {
+  border-top: 1px solid var(--line);
+  background: #eef2f7;
+}
+
+#footerBody {
+  min-height: 120px;
+  color: var(--muted);
+}
+
+#footerBody p {
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@media (max-width: 820px) {
+  #navBar {
+    min-height: auto;
+    padding-top: 14px;
+    padding-bottom: 14px;
+    align-items: flex-start;
+  }
+
+  #navBar nav {
+    max-width: 65%;
+  }
+
+  #navBar nav ul {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+
+  #totalCount {
+    display: none;
+  }
+
+  .defaultPageMargin,
+  main.defaultPageMargin {
+    width: calc(100% - 32px);
+  }
+
+  main.defaultPageMargin {
+    padding-top: 48px;
+  }
+
+  #pageHero {
+    height: 260px;
+  }
+
+  h1 {
+    padding: 0 16px;
+  }
+
+  #carouselMain {
+    min-height: 340px;
+  }
+
+  .outOfFocusArt {
+    display: none;
+  }
+
+  .inFocusArt {
+    width: 100%;
+  }
+}
+
+@media (max-width: 520px) {
+  #navBar > a {
+    max-width: 110px;
+  }
+
+  #navBar nav {
+    max-width: 70%;
+  }
+
+  .navLink {
+    padding: 5px 7px;
+    font-size: 0.72rem;
+  }
+
+  #pageHero {
+    height: 220px;
+  }
+
+  h1 {
+    font-size: 2.1rem;
+  }
+
+  #content table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  #content th,
+  #content td {
+    min-width: 120px;
+  }
+}
