@@ -48,19 +48,20 @@ There is also a limit. The remedies are civil, and breaking the rule is not a cr
 
 ## References
 
-[European Banking Authority, European Insurance and Occupational Pensions Authority, & European Securities and Markets Authority. (2025). Online finansiel svindel i en kunstig intelligens verden. Publications Office of the European Union. https://doi.org/10.2853/6866412
+European Banking Authority, European Insurance and Occupational Pensions Authority, & European Securities and Markets Authority. (2025). Online finansiel svindel i en kunstig intelligens verden. Publications Office of the European Union. https://doi.org/10.2853/6866412
 
-[Finans Danmark. (2026). Investeringssvindlere lænser danskerne for 89 millioner kroner på seks måneder. Finans Danmark [Press]. https://via.ritzau.dk/pressemeddelelse/15176607/investeringssvindlere-laenser-danskerne-for-89-millioner-kroner-pa-seks-maneder?publisherId=13561325&lang=da]
-[Karner, L. (2026, September 3). Investeringssvindel i AI-æraen – sådan gennemskuer du de falske tilbud. Nordea. https://www.nordea.com/da/nyhed/investeringssvindel-i-ai-aeraen-saadan-gennemskuer-du-de-falske-tilbud]
+Finans Danmark. (2026). Investeringssvindlere lænser danskerne for 89 millioner kroner på seks måneder. Finans Danmark [Press]. https://via.ritzau.dk/pressemeddelelse/15176607/investeringssvindlere-laenser-danskerne-for-89-millioner-kroner-pa-seks-maneder?publisherId=13561325&lang=da
 
-[Lehmann, C. (2025, September 19). Jakob Engel-Schmidts deepfake-forbud går for vidt, mener organisation. Altinget. https://www.altinget.dk/digital/artikel/jakob-engel-schmidts-deepfake-forbud-gaar-for-vidt-mener-organisation]
+Karner, L. (2026, September 3). Investeringssvindel i AI-æraen – sådan gennemskuer du de falske tilbud. Nordea. https://www.nordea.com/da/nyhed/investeringssvindel-i-ai-aeraen-saadan-gennemskuer-du-de-falske-tilbud
 
-[Min, R. (2026, August 10). Denmark introduces bill to protect people’s faces and voices from deepfakes. Euronews. https://www.euronews.com/2026/10/08/denmark-introduces-a-bill-protecting-peoples-faces-and-voices-from-deepfakes]
+Lehmann, C. (2025, September 19). Jakob Engel-Schmidts deepfake-forbud går for vidt, mener organisation. Altinget. https://www.altinget.dk/digital/artikel/jakob-engel-schmidts-deepfake-forbud-gaar-for-vidt-mener-organisation
 
-[OECD. (n.d.). AI-Generated Voice Used in Attempted Fraud Against Danish Industry Group. Retrieved 6 December 2026, from https://oecd.ai/en/incidents/2026-10-29-ad0d]
+Min, R. (2026, August 10). Denmark introduces bill to protect people’s faces and voices from deepfakes. Euronews. https://www.euronews.com/2026/10/08/denmark-introduces-a-bill-protecting-peoples-faces-and-voices-from-deepfakes
 
-[Paternoster, T. (2024, November 4). Danish celebrities report Meta to police over fraudulent ads. Euronews. https://www.euronews.com/2024/04/11/danish-celebrities-report-meta-to-police-over-fraudulent-ads]
+OECD. (n.d.). AI-Generated Voice Used in Attempted Fraud Against Danish Industry Group. Retrieved 6 December 2026, from https://oecd.ai/en/incidents/2026-10-29-ad0d
 
-[Petersen, L. B. (2026, October 29). Dansk Industris direktør udsat for identitetstyveri. TV2 Nyheder. nyheder.tv2.dk. https://nyheder.tv2.dk/samfund/2026-10-29-dansk-industris-direktoer-udsat-for-identitetstyveri]
+Paternoster, T. (2024, November 4). Danish celebrities report Meta to police over fraudulent ads. Euronews. https://www.euronews.com/2024/04/11/danish-celebrities-report-meta-to-police-over-fraudulent-ads
 
-[Rijo, L. (2026, October 9). Denmark’s deepfake bill makes publishers prove consent from January 2027. PPC Land. https://ppc.land/denmarks-deepfake-bill-makes-publishers-prove-consent-from-january-2027/]
+Petersen, L. B. (2026, October 29). Dansk Industris direktør udsat for identitetstyveri. TV2 Nyheder. nyheder.tv2.dk. https://nyheder.tv2.dk/samfund/2026-10-29-dansk-industris-direktoer-udsat-for-identitetstyveri
+
+Rijo, L. (2026, October 9). Denmark’s deepfake bill makes publishers prove consent from January 2027. PPC Land. https://ppc.land/denmarks-deepfake-bill-makes-publishers-prove-consent-from-january-2027/
