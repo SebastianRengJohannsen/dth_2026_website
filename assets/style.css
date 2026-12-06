@@ -228,7 +228,7 @@ main img {
   transform: scale(1);
 }
 
-#page_two h2 { color: var(--red); }
+#page_two h2 { color: var(--black); }
 
 #totalCount {
   align-self: center;
