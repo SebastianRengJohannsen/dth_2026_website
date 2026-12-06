@@ -235,11 +235,11 @@ main img {
   margin: 0;
 }
 
-/* Tech editorial refresh */
+
 :root {
   --ink: #15181d;
   --muted: #667085;
-  --paper: #f7f9fc;
+  --paper: #f7f9fc83;
   --line: #dde3ea;
   --code-blue: #2563eb;
   --accent-red: #d9485f;
