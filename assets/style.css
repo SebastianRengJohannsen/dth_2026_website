@@ -407,11 +407,11 @@ main h2 + p {
   font-weight: 300;
 }
 
-#page_five h2:last-of-type {
+body:is(#page_one, #page_two, #page_three, #page_four, #page_five) h2:last-of-type {
   margin-bottom: 20px;
 }
 
-#page_five h2:last-of-type ~ p {
+body:is(#page_one, #page_two, #page_three, #page_four, #page_five) h2:last-of-type ~ p {
   margin-left: 24px;
   padding: 12px 18px;
   border-left: 4px solid var(--code-blue);
